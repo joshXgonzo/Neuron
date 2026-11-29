@@ -64,7 +64,7 @@ An alias in bash is only used for shortening a string (one command). This cannot
 
 Instead of typing the command: `$ nmap -Pn -A -osscan-limit 192.168.0.1`
 We can create an alias:
-`$ alias nmapp "-Pn -A -osscan-limit"`
+`$ alias nmapp="-Pn -A -osscan-limit"`
 Then use the alias: `$ nmapp 192.168.0.1`
 
 When wanting this shortcut like behavior, the better methodology are to use functions.

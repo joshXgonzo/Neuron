@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+
+SCRIPT_PATH="$PWD/01_commands_and_scripts"
+
+echo "This script is going to call the other script"
+source "$SCRIPT_PATH" whiw we hi josh gib
+echo "This script has returned from calling the other script"

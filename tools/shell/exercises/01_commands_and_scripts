@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# 
+# Objectives: 
+# 1. Learn how to make a bash script
+# 2. Learn to execute a bash script
+# 3. Learn how to read the OS variables
+# 
+# Description:
+# This script output to standard output the number of arguments it takes in, and 
+# the script must be executed three different ways
+# 
+# Method 1: Adding the full path to the script command `./01_commands_and_scripts`
+# Method 2: Adding it to the shell's PATH variable: 01_commands_and_scripts
+# - Needed to use: export PATH="$PATH:$PWD" in the directory where the executable lives
+# Method 3: From another bash script 
+# -  
+# Method 4: bash 01_commands_and_scripts 
+# - Passing the executable straight to a interpreter
+# - Creates another process 
+# Method 5: source 01_commands_and_scripts
+# - Executes the script in the current shell
+# 
+# Owner: Joshua Gonzalez
+# Date: 11.28.26
+
+echo "Total amount of arguments passed: $#"
+

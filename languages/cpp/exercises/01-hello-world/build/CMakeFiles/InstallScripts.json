@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/joshuago/Neuron/languages/cpp/exercises/build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

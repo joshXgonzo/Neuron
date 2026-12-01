@@ -1,3 +1,0 @@
-/home/joshuago/Neuron/languages/cpp/exercises/build/CMakeFiles/HelloWorld.dir
-/home/joshuago/Neuron/languages/cpp/exercises/build/CMakeFiles/edit_cache.dir
-/home/joshuago/Neuron/languages/cpp/exercises/build/CMakeFiles/rebuild_cache.dir

@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/CppProject.dir/link.d "CMakeFiles/CppProject.dir/01-hello-world.cpp.o" -o CppProject

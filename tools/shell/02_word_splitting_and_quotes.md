@@ -38,8 +38,7 @@ Rule of Thumb: Double quote every expansion.
 **Omit quotes when**:
 
 1. You are putting quotes on the right hand side of a simple scalar variable assignment
-
-- Ex. `foo=$bar`
+   - Ex. `foo=$bar`
 
 2. The word following a `case` keyword
 3. Inside a `[[...]]` construct, except on the right hand side of `=, =~, !=, ==`

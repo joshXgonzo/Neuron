@@ -94,7 +94,7 @@ Executables are often referred to as external commands or applications defined b
 
 ### Scripts
 
-Bash scripts are a sequence of commands which are executed one after another. There exists commands that exist asyncrhonously, which will be discussed in a later chapter. It is quite simple to create a script. Simply make a file, and put the **interpreter directive** on the first line. This line usually comes in one of two forms when using bash: 
+Bash scripts are a sequence of commands which are executed one after another. There exists commands that exist asyncrhonously, which will be discussed in a later chapter. It is quite simple to create a script. Simply make a file, and put the **interpreter directive** on the first line. This line usually comes in one of two forms when using bash:
 
 ```bash
 #!/bin/bash
